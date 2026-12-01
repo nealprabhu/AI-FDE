@@ -21,5 +21,10 @@ what is an agent
 UNDERCOVER: Fictional travell insurer.
 
 Part 4: Using LangChain create_agent
-
+ Reminder: LangChain create_agent
+            1. Describe the LLM with a LangChain class like ChatOpenAI
+            2. Turn a function into a tool with @tool
+            3. create_agent builds the agent and invoke() runs its loop
+           
+       
 
