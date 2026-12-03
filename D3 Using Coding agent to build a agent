@@ -1,3 +1,17 @@
 Setting up claude code cli.(any other cli coding agent)
 
 
+List of files and meaning
+Agents.md   (markdown) It instructs the agent to read at the start of every session
+(first it checks for claude.md if it isnt there thet it checks agents.md)
+
+
+#for Coding Standards
+See docs/CODING_STANDARDS.md
+
+Permission  modes:
+-> Manual
+-> Accept Edits
+-> Plan 
+-> Auto (accept / redirect to you)
+-> Bypass mode
