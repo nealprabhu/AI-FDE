@@ -15,3 +15,24 @@ Permission  modes:
 -> Plan 
 -> Auto (accept / redirect to you)
 -> Bypass mode
+
+---------------------------------------------------------------------------------
+Tips for success:
+=>Clear  the context : /context or /clear
+=>Plan first :
+=> Verifical phasis : 
+=> Checkpoint :
+=> Ask for options
+=> keep notes (keeping track in repo)
+
+Setting MCP server
+claude mcp add playwright -- npx -y  @playwright/mcp@latest
+//can also write for codex and others
+//playright is a testing library
+
+claude mcp list
+// to check the list of servers connected 
+__________________________________________________________________________________
+
+ADLC-  AGENTIC DEVELOPMENT LIFECYCLE
+
