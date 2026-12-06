@@ -31,8 +31,22 @@ claude mcp add playwright -- npx -y  @playwright/mcp@latest
 //playright is a testing library
 
 claude mcp list
-// to check the list of servers connected 
+// to cpm heck the list of servers connected 
 __________________________________________________________________________________
 
-ADLC-  AGENTIC DEVELOPMENT LIFECYCLE
+## ADLC-  AGENTIC DEVELOPMENT LIFECYCLE
 
+Control Built into the repo
+=> Formatting and linting
+=>Type checking
+=>Unit test (80%)
+=> End to End
+=>The pre-commit hook(lefthook)
+
+---------------------------------------------------------------------------------
+Working in the Repo (commands)
+
+uv sync 
+npm install
+npm run dev (To start backend and dashboard)
+npn run check (to run every check)
