@@ -50,3 +50,13 @@ uv sync
 npm install
 npm run dev (To start backend and dashboard)
 npn run check (to run every check)
+
+(create new branch)
+git checkout -b week1day3-prabhu 
+
+/model (to select the model)
+/effort (to select the low , medium or high)
+/claude or /auggie or any other agent
+/please plan the pilot
+/ Please implement the plan for  the pilot
+(after all the phases are been checked  run npm run check again to doubly check again)
