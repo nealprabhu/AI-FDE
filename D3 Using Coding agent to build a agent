@@ -60,3 +60,15 @@ git checkout -b week1day3-prabhu
 /please plan the pilot
 / Please implement the plan for  the pilot
 (after all the phases are been checked  run npm run check again to doubly check again)
+_____________________________________________________________________________________
+Inference:
+Using a trained model. It reads the input sequence and predicts the once token at time feeding each token back in(the auto -regression trick)
+
+GPU:
+The graphics card that  build to run huge number of calculation  in parallel
+
+GPU mennory:
+the memory of GPU that works from, (in PC its called as VRAM and in Mac its called and unified memory)
+
+Bandwidth:
+How quickly can thge GPU read the memory 
