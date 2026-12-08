@@ -1,5 +1,28 @@
 Propiterary and Open models
   Two different approach for LLMs
 
-Propitory model(Paid model):
+Propitory model(Paid model):CHAT-GPT, Gemini, Claude
+
+Open-source: K2 horizon from MBZUAI
+
+Open weight: Gemma 4
+
+Restricted: Kimi K3,
+
+__________________________________________________________________________________
+Dense and Mixture of Expert models
+
+An MoE model uses a share of its weight for each to
+ken
+
+HOW ROUTER WORKS?
+Router is the part of the model and learns it choices in training
+
+Dense or Mixture of experts:
+If memory is constrain then choose dense
+
+Quantization:
+
+Storing  each weight in fewer bits, which shrinks the model and speeds it up.
+
 
