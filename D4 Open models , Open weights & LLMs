@@ -25,4 +25,24 @@ Quantization:
 
 Storing  each weight in fewer bits, which shrinks the model and speeds it up.
 
+_________________________________________________________________________________
+Ollama, LM Studio,llama.cpp, vLLM 
 
+for one person: Ollama, LM Studio (for Mac, PC and linux)
+Under the hood: llama.cpp, mlx-lm (cpu and GPU, apple silicon only)
+For many users/ Production : vllm, sglang(Nvidia, AMD gpu)
+
+COMMAND
+uv tool install llmfit
+llmfit - //to check which model fits in our system
+
+___________________________________________________________________________________
+
+Install Ollama
+// commands
+ollama -v
+ollama serve
+ollama pull qwen3.5:4b
+// http://localhost:11434  ## to check if ollama is running in our local
+ollama run qwen3.5:4b
+ollama run gemma4:e2b-it-qat
