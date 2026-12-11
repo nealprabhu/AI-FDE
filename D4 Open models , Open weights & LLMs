@@ -46,3 +46,18 @@ ollama pull qwen3.5:4b
 // http://localhost:11434  ## to check if ollama is running in our local
 ollama run qwen3.5:4b
 ollama run gemma4:e2b-it-qat
+
+___________________________________________________________________________________
+
+OpenRouter Traps
+OpenRouter can send same models to different providers
+
+CHOOSE THE PRovider yourself:
+
+By telling the open router which provider to use and in which heirarchy
+
+___________________________________________________________________________________
+Run all the command in week1 day 4 
+and understand the usgae of token cost and optimizing tokens
+
+
