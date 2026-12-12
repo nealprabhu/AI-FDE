@@ -9,3 +9,13 @@ Upgrading the product
 
 Some logistic before we begin
 
+Two alternate approach
+1=> take the Harness file i.e form labs/ week1day5_product_HARNESS.md to docs / HARNESS.md (rename it)
+
+2=> checkout to week1-day5 for ed (git checkout week1day5-start)
+
+ // claude 
+// please plan the harness in docs/ HARNESS.MD
+PLAN-HARNESS .md will be created with details harness plan
+
+        
