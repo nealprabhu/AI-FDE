@@ -18,4 +18,7 @@ Two alternate approach
 // please plan the harness in docs/ HARNESS.MD
 PLAN-HARNESS .md will be created with details harness plan
 
+// to queue up 5 task
+uv run -m agent --cap 5
+
         
