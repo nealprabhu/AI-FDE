@@ -1,2 +1,13 @@
 AI Architecture
+//////////////////////////////////////////////
+The agent for x
+
+When to add another subagent 
+=> Context isolation for more accuracy (focused prompt for more accurate coutcome)
+=> An Independent Check (focused promt the evalvate against ruberic)
+=> Cost Efficiency 
+=> Speed Optimization
+=> Increase security with focused permission
+
+
 
