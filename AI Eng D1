@@ -28,4 +28,10 @@ Observability and langfuse
 => scores
 
 
+Langfuse URL
+https://langfuse.com/
+create a org
+Create a new API key and paste it in .env of undercover proj
+
+
 
