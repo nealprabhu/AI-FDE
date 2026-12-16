@@ -10,4 +10,22 @@ When to add another subagent
 => Increase security with focused permission
 
 
+//////////////////////////////////////////////////////
+
+EVAL
+Types of Evals
+-> Direct Measurement (like we did in Undercover)
+-> LLM as a judge.(Another agent reviewing the agent)
+-> Human Review 
+
+The confusion Matrix (false positive/ negative)
+///////////////////////////////////////////////////////
+
+Observability and langfuse
+=> Traces 
+=> Dataset 
+=> Experiments 
+=> scores
+
+
 
